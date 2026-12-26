@@ -1,5 +1,11 @@
 # 鹈鹕飞骑 · Pelican Ride
 
+## 在线试玩
+
+👉 **[点击开始游戏](https://wang-junjian.github.io/pelican-ride/)**（也可打开仓库内的 **鹈鹕飞骑.html**）
+
+## 离线游玩
+
 双击 **鹈鹕飞骑.html**，在支持 WebGL 2 的浏览器中打开，即可离线游玩。游戏已内嵌 Three.js、中文字体和音效。建议使用启用硬件加速的 Chrome 或 Edge。
 
 ## 怎么玩
