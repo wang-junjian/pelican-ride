@@ -1,0 +1,21 @@
+{
+  "name": "pelican-ride",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs",
+    "test": "node --test test.mjs",
+    "test:browser": "node browser-test.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource/noto-sans-sc": "^5.2.8",
+    "esbuild": "0.25.10",
+    "playwright-core": "1.55.0"
+  }
+}

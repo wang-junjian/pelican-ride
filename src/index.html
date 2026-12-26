@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#5bc5fa">
+<title>鹈鹕飞骑 · Pelican Ride</title>
+<style>/*css*/</style>
+</head>
+<body data-mode="menu">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="i-cup" viewBox="0 0 32 32">
+  <path d="M8 7H3c0 7 2 11 9 11M24 7h5c0 7-2 11-9 11" stroke="#f5980f" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M14 18h4v5l4 2v2H10v-2l4-2Z" fill="#e78c15"/><path d="M6 3h20l-2 11q-1 7-8 7t-8-7Z" fill="#ffbe0b"/>
+  <path d="m16 5 1.7 3.6 4 .6-2.9 2.8.7 4-3.5-2-3.5 2 .7-4-2.9-2.8 4-.6Z" fill="#fffad2"/>
+  <rect x="7" y="26" width="18" height="4" rx="2" fill="#ae5315"/>
+ </symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4A2.3 2.3 0 0 1 8.5 2L22 10a2.3 2.3 0 0 1 0 4L8.5 22A2.3 2.3 0 0 1 5 20Z"/></symbol>
+ <symbol id="i-audio" viewBox="0 0 24 24"><path d="M2 9q0-1 1-1h3l5-4q1-.8 1.7.2V20c-.4.6-.9.7-1.7 0l-5-4H3q-1 0-1-1Z" fill="currentColor"/><path d="M16 8q3.6 4 0 8m3-11q6.5 7 0 14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></symbol>
+ <symbol id="i-muted" viewBox="0 0 24 24"><path d="M2 9q0-1 1-1h3l5-4q1-.8 1.7.2V20c-.4.6-.9.7-1.7 0l-5-4H3q-1 0-1-1Z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+ <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M4 15v5h5M20 9V4h-5m5 11v5h-5" stroke="currentColor" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5M9 20v-5H4m11 5v-5h5" stroke="currentColor" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-help" viewBox="0 0 24 24"><path d="M6.6 8c.4-6.8 11.2-6.6 10.8-.2C17.25 11.4 12 11 12 15" stroke="currentColor" fill="none" stroke-width="3.25" stroke-linecap="round"/><circle cx="12" cy="20" r="1.95" fill="currentColor"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5.4" height="18" rx="1.6" fill="currentColor"/><rect x="14" y="3" width="5.4" height="18" rx="1.6" fill="currentColor"/></symbol>
+ <symbol id="i-heart" viewBox="0 0 32 32"><path d="M16 28C12 25 2 18 2 11A7.6 7.6 0 0 1 16 7 7.6 7.6 0 0 1 30 11c0 7-10 14-14 17Z" fill="currentColor" stroke="#fff" stroke-width="1.8"/><path d="M6 11q0-4 4-4" stroke="white" fill="none" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-fish" viewBox="0 0 42 31"><path d="m28 13 10-8v21l-10-8M15 9 19 2l6 6M15 23l6 6 5-7" fill="#ff9522" stroke="#f78913" stroke-linejoin="round" stroke-width="3"/><path d="M2 16Q14-4 32 16 14 34 2 16Z" fill="#ffcb22" stroke="#ec8408" stroke-width="1.5"/><circle cx="11" cy="14" r="2.4" fill="#213a61"/><path d="M13 10q6-3 11 1" fill="none" stroke-width="2.3" stroke="#fff9b1" stroke-linecap="round"/></symbol>
+ <symbol id="i-star" viewBox="0 0 32 32"><path d="m16 1 4.8 9.5 10.3 1.8-7.5 7.4 1.7 10.8-9.3-5.1-9.3 5.1 1.7-10.8L1 12.3l10.2-1.8Z" stroke="currentColor" fill="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+ <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V3h16v12H5" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/><path d="M4 3h5v6H4Zm10 0h6v6h-6ZM9 9h5v6H9Z" fill="currentColor"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="3.3" stroke-linejoin="round"/></symbol>
+ <symbol id="i-jump" viewBox="0 0 24 24"><path d="M12 16V4m-7 7 7-7 7 7M5 21h14" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="3.1" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<main id="app">
+ <canvas id="game" aria-label="珊瑚海岸三维骑行赛道"></canvas>
+ <div id="wind"></div><div id="flash"></div>
+ <aside class="record in-menu"><svg><use href="#i-cup"/></svg><span>最高分</span><b id="record">0</b></aside>
+ <nav class="tools">
+  <button class="round in-menu" id="help" title="玩法说明" aria-label="玩法说明"><svg><use href="#i-help"/></svg></button>
+  <button class="round" id="sound" title="音效" aria-label="切换音效"><svg><use href="#i-audio"/></svg></button>
+  <button class="round in-menu" id="full" aria-label="全屏" title="切换全屏"><svg><use href="#i-expand"/></svg></button>
+  <button class="round in-race" id="pause" title="暂停 P" aria-label="暂停"><svg><use href="#i-pause"/></svg></button>
+ </nav>
+ <div class="in-menu" id="titleBlock">
+   <h1 aria-label="鹈鹕飞骑">
+    <div class="brand" aria-hidden="true">
+      <div class="motion left"></div><div class="motion right"></div>
+      <span class="pop pop1">✦</span><span class="pop pop2">✦</span>
+      <div class="word first" data-t="鹈鹕">鹈鹕</div>
+      <div class="word last" data-t="飞骑">飞骑</div>
+      <div class="english"><svg><use href="#i-star"/></svg>PELICAN RIDE<svg><use href="#i-star"/></svg></div>
+    </div>
+   </h1>
+   <button class="action" id="start"><svg><use href="#i-play"/></svg>开始骑行</button>
+ </div>
+ <div class="guide in-menu">
+   <div class="keys"><kbd>←</kbd><kbd>→</kbd><span>换道</span><i></i><kbd class="wide">空格</kbd><span>跳跃</span><i></i><kbd>P</kbd><span>暂停</span></div>
+   <div class="touch-guide">左右滑动换道　·　上滑跳跃</div>
+ </div>
+ <div id="hud" class="in-race">
+    <div class="points"><div class="score"><span>得分</span><b id="score">0</b></div>
+    <div class="catch"><svg><use href="#i-fish"/></svg><b id="fish">0</b></div>
+    <div id="hearts"><svg><use href="#i-heart"/></svg><svg><use href="#i-heart"/></svg><svg><use href="#i-heart"/></svg></div></div>
+    <div class="progress"><span id="metres">0 / 1200 m</span><div class="track"><div id="fill"></div></div><svg><use href="#i-flag"/></svg></div>
+    <div id="notice"></div><div id="collect"></div>
+    <div id="boost"><span>极速冲刺</span><div><div id="turbo"></div></div></div>
+    <div class="touch"><button class="round" id="left" aria-label="左移"><svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button><button class="round" id="right" aria-label="右移"><svg><use href="#i-arrow"/></svg></button><button class="round" id="jump" aria-label="跳跃"><svg><use href="#i-jump"/></svg></button></div>
+ </div>
+ <section id="overlay" hidden>
+   <article role="dialog" aria-modal="true" aria-labelledby="caption">
+    <div class="banner"><svg><use href="#i-star"/></svg><h2 id="caption"></h2><svg><use href="#i-star"/></svg></div>
+    <div id="info"></div>
+    <button class="action" id="primary"></button>
+    <div class="secondary"><button id="restart">重新开始</button><button id="home">返回首页</button></div>
+   </article>
+ </section>
+ <div id="loader"><div><svg><use href="#i-fish"/></svg><span>正在准备赛道…</span></div></div>
+</main>
+<script>/*game*/</script>
+</body>
+</html>

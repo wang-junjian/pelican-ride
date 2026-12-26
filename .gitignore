@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+
+# Screenshots produced by inspect.mjs
+/menu.jpg
+/play.jpg
+/pause.jpg
+/mobile.jpg
+/phoneplay.jpg
