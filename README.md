@@ -2,7 +2,7 @@
 
 ## 在线试玩
 
-👉 **[点击开始游戏](https://wang-junjian.github.io/pelican-ride/)**（也可打开仓库内的 **鹈鹕飞骑.html**）
+👉 **[点击开始游戏](https://wangjunjian.com/pelican-ride/)**（也可下载仓库内的 **鹈鹕飞骑.html** 离线游玩）
 
 ## 离线游玩
 
